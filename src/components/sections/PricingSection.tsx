@@ -31,7 +31,7 @@ const PricingSection = () => {
                 <span className="text-xs font-bold text-primary-foreground uppercase tracking-wider font-body">Últimas vagas</span>
               </div>
               <p className="text-primary font-body font-medium text-sm uppercase tracking-wider">2º Lote</p>
-              <p className="mt-3 text-4xl font-heading font-bold text-text-heading">R$ 39,90</p>
+              <p className="mt-3 text-4xl font-heading font-bold text-text-heading">R$ 67,00</p>
               <div className="mt-3 flex items-center justify-center gap-1.5 text-primary">
                 <Clock className="w-4 h-4" />
                 <span className="text-sm font-medium font-body">Vagas limitadas</span>
