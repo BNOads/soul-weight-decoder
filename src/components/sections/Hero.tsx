@@ -13,7 +13,7 @@ const Hero = () => {
             <img
               src={logoEvaCarla}
               alt="Eva Carla Terapeuta"
-              className="w-40 md:w-52 mx-auto mb-10"
+              className="w-20 md:w-28 mx-auto mb-10"
               loading="eager"
             />
           </AnimateOnScroll>
