@@ -1,4 +1,4 @@
-import facilitatorImage from "@/assets/facilitator-image.jpg";
+import facilitatorImage from "@/assets/eva-carla-photo.png";
 import AnimateOnScroll from "@/components/AnimateOnScroll";
 
 const AuthoritySection = () => {
